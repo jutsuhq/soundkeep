@@ -6,7 +6,7 @@
 
 **Soundkeep is a free, open-source video to audio converter for iPhone.** It pulls the sound out of any video and saves it as MP3, M4A, WAV, AIFF or a ringtone, right on the phone. No upload, no account, no ads, no length limit.
 
-[Quick start](#quick-start) · [Screenshots](#screenshots) · [Features](#what-it-does) · [FAQ](#faq) · [Build from source](#build-from-source)
+[Website](https://jutsustudio.com/soundkeep/) · [Quick start](#quick-start) · [Screenshots](#screenshots) · [Features](#what-it-does) · [FAQ](#faq) · [Build from source](#build-from-source)
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-4f46e5.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/platform-iOS%2026%2B-000000?logo=apple&logoColor=white)](#at-a-glance)
@@ -23,6 +23,7 @@
 | | |
 |---|---|
 | Platform | iPhone, iOS 26 or later |
+| Website | [jutsustudio.com/soundkeep](https://jutsustudio.com/soundkeep/) |
 | Price | Free. No subscription, no in-app purchases, no ads |
 | Input | Videos from Photos or Files, or any video or audio shared from another app |
 | Output | MP3 (LAME), M4A (AAC), WAV, AIFF and M4R ringtones, at 128, 192, 256 or 320 kbps |
