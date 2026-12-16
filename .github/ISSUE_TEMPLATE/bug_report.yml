@@ -1,0 +1,47 @@
+name: Bug report
+description: Something in Soundkeep doesn't work as it should.
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected and what you saw instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Import a 20 min screen recording from Photos
+        2. Convert to MP3, 320 kbps
+        3. ...
+  - type: input
+    id: device
+    attributes:
+      label: Device and iOS version
+      placeholder: iPhone 16, iOS 26.2
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: Settings › About, or the commit if you built it yourself.
+  - type: dropdown
+    id: format
+    attributes:
+      label: Output format
+      options:
+        - MP3
+        - M4A
+        - WAV
+        - AIFF
+        - Ringtone (M4R)
+        - Not related to converting
+  - type: textarea
+    id: media
+    attributes:
+      label: Screenshots or a short screen recording
+      description: Don't attach videos you don't want public.
