@@ -108,7 +108,7 @@ MP3 (encoded with LAME), M4A (AAC), WAV, AIFF and M4R ringtones. MP3, M4A and M4
 
 ### How do I set a sound as my ringtone?
 
-Convert to **M4R**, trim to 30 seconds, then share the file to GarageBand and export it as a ringtone, or sync it from a Mac. iOS does not let third-party apps install ringtones directly.
+Convert to **M4R** and trim to 30 seconds, then tap **Share**, choose **Use as Ringtone** and pick it in Settings › Sounds & Haptics. iOS 26 sets it without GarageBand or a Mac.
 
 ### Where are my files?
 
